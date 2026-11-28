@@ -797,12 +797,8 @@
 
                 <!-- Pflichtangaben Links -->
                 <div class="flex flex-wrap justify-center gap-6 text-sm font-semibold">
-                    <button type="button" onclick="openLegalModal('impressum')" class="hover:text-[#50C878] transition-colors cursor-pointer">
-                        Impressum
-                    </button>
-                    <button type="button" onclick="openLegalModal('datenschutz')" class="hover:text-[#50C878] transition-colors cursor-pointer">
-                        Datenschutz
-                    </button>
+                    <a href="impressum.html" class="hover:text-[#50C878] transition-colors">Impressum</a>
+<a href="datenschutz.html" class="hover:text-[#50C878] transition-colors">Datenschutz</a>
                 </div>
             </div>
             <div class="mt-8 pt-6 border-t border-white/10 text-center text-xs text-white/55">
@@ -816,9 +812,7 @@
         <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden border border-[#000055]/15">
             <div class="px-6 py-4 border-b border-[#000055]/10 bg-[rgba(0,0,85,0.05)] flex justify-between items-center">
                 <h3 id="modal-title" class="font-heading text-xl font-bold text-[#000055]">Impressum</h3>
-                <button type="button" onclick="closeLegalModal()" aria-label="Schließen" class="p-2 rounded-xl text-[#000055]/70 hover:bg-[#000055]/10 hover:text-[#000055] transition-colors font-bold">
-                    ✕
-                </button>
+                <a href="impressum.html" class="hover:text-[#50C878] transition-colors">Impressum</a>
             </div>
             <div id="modal-content" class="p-6 sm:p-8 overflow-y-auto text-sm text-[#000055]/85 space-y-4 leading-relaxed">
                 <!-- Inhalt wird per JS eingefügt -->
